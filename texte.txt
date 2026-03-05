@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio — MDS PRESTATIONS</title>
+  <style>
+    :root{
+      --bg:#0b0b0c; --card:#121214; --muted:#a7a7ad; --text:#f5f5f7;
+      --line:rgba(255,255,255,.08); --accent:#d4af37;
+    }
+    *{box-sizing:border-box}
+    body{margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Arial,sans-serif; background:var(--bg); color:var(--text)}
+    a{color:inherit; text-decoration:none}
+    .wrap{max-width:1100px; margin:0 auto; padding:0 20px}
+    .top{padding:18px 0; border-bottom:1px solid var(--line); background:rgba(11,11,12,.7); backdrop-filter: blur(10px); position:sticky; top:0}
+    .row{display:flex; align-items:center; justify-content:space-between; gap:12px}
+    .brand{display:flex; align-items:center; gap:10px; font-weight:800}
+    .dot{width:10px;height:10px;border-radius:50%; background:var(--accent)}
+    .btn{border:1px solid var(--line); padding:10px 14px; border-radius:10px; background:rgba(255,255,255,.04); font-weight:700}
+    h1{margin:24px 0 6px; font-size:34px}
+    .sub{color:var(--muted); margin:0 0 18px}
+    .grid{display:grid; grid-template-columns:1fr 1fr; gap:14px; padding:10px 0 40px}
+    .card{border:1px solid var(--line); background:rgba(18,18,20,.7); border-radius:14px; padding:14px}
+    .card h3{margin:0 0 10px; font-size:16px}
+    .ph{color:var(--muted); font-size:13px; margin:0 0 10px}
+    .embed{
+      width:100%; aspect-ratio:16/9; border:0; border-radius:12px;
+      background:#000;
+    }
+    .note{color:var(--muted); font-size:12px; margin-top:10px}
+    @media(max-width:860px){ .grid{grid-template-columns:1fr} h1{font-size:28px} }
+  </style>
+</head>
+<body>
+  <div class="top">
+    <div class="wrap row">
+      <div class="brand"><span class="dot"></span> MDS PRESTATIONS</div>
+      <div style="display:flex; gap:10px;">
+        <a class="btn" href="index.html">Retour</a>
+        <a class="btn" href="mailto:maxime@mdsprestations.com?subject=Audit%20gratuit%20MDS%20Prestations">Audit gratuit</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <h1>Portfolio — Réalisations</h1>
+    <p class="sub">Sélection de contenus courts (présentation véhicule, teaser, contenu institutionnel). Remplace les liens ci-dessous par tes vidéos.</p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Présentation véhicule — Instagram</h3>
+        <p class="ph">Objectif : désir + crédibilité + prise de contact.</p>
+        <!-- Remplace VIDEO_ID par ton ID YouTube : https://www.youtube.com/watch?v=VIDEO_ID -->
+        <iframe class="embed" src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe>
+        <div class="note">Astuce : si tu n’as pas YouTube/Vimeo, tu peux mettre un lien Drive en bouton à la place.</div>
+      </div>
+
+      <div class="card">
+        <h3>Teaser automobile — Projet</h3>
+        <p class="ph">Objectif : attention + storytelling + conversion.</p>
+        <iframe class="embed" src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe>
+      </div>
+
+      <div class="card">
+        <h3>Contenu institutionnel — Association</h3>
+        <p class="ph">Objectif : clarté + contrainte + livraison propre.</p>
+        <iframe class="embed" src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe>
+      </div>
+
+      <div class="card">
+        <h3>Avant / Après — Detailing</h3>
+        <p class="ph">Objectif : preuve + réservation rapide.</p>
+        <iframe class="embed" src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
